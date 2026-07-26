@@ -57,7 +57,8 @@ A Microsoft Excel-based HR Analytics Dashboard that transforms employee data int
 
 ## 📷 Dashboard Preview
 
-(Add Dashboard Screenshot Here)
+
+<img width="894" height="1512" alt="ScreenShot" src="https://github.com/user-attachments/assets/ca26746e-fa6a-4e7c-b54f-5abdf6e2dd9e" />
 
 ---
 
