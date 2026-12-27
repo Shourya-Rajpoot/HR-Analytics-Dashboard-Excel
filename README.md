@@ -1,6 +1,15 @@
 # HR-Analytics-Dashboard-Excel
 A Microsoft Excel-based HR Analytics Dashboard that transforms employee data into actionable business insights using Pivot Tables, Pivot Charts, Slicers, and interactive visualizations.
 
+## Dataset
+- File: HRDataset_v14.csv — 311 rows × 36 columns (one row per employee)
+- Key fields used: Salary, Absences, PerformanceScore,
+   EmpSatisfaction (1–5), SpecialProjectsCount, Department, ManagerName
+- Workforce snapshot: 207 active employees, 104 terminated (33.4%);
+  largest department is Production (209), followed by IT/IS (50) and Sales (31)
+- Salary range: $45,046–$250,000 (mean $69,021, median $62,810)
+
+
 ## 🎯 Objectives
 
 - Analyze employee performance
@@ -45,15 +54,18 @@ A Microsoft Excel-based HR Analytics Dashboard that transforms employee data int
 
 ## 💡 Key Insights
 
-- High-performing employees generally receive higher salaries.
-
-- Employees involved in more special projects tend to have better performance scores.
-
-- Employee satisfaction varies across different managers.
-
-- Absenteeism can influence salary trends and overall workforce productivity.
-
----
+- Top performers earn more and are more satisfied. "Exceeds" employees
+  (37) average $77,145 salary and 4.11/5 satisfaction, vs $58,971 and 2.54/5
+  for employees on a PIP (13).
+- Absenteeism does not follow the obvious pattern. "Needs Improvement"
+  employees have the highest average absences (11.3), but PIP employees have
+  the lowest (8.3) — attendance alone does not explain performance ratings.
+- Pay differs sharply by department. IT/IS averages $97,065 and Software
+  Engineering $94,989, vs $59,954 in Production and $69,061 in Sales.
+- Satisfaction varies by manager. Among managers with 15+ reports,
+  average satisfaction ranges from 3.41/5 to 4.10/5.
+- Salary correlates with special-projects count (r ≈ 0.51), but this is likely
+  confounded by role and department — correlation is not causation.
 
 ## 📷 Dashboard Preview
 
@@ -78,6 +90,13 @@ A Microsoft Excel-based HR Analytics Dashboard that transforms employee data int
 
 ---
 
+## Limitations
+- Single-company snapshot; results do not generalise to other organisations.
+- Satisfaction and performance are recorded scores, not independently verified.
+- Relationships shown are descriptive, not causal.
+
+
 ## 👨‍💻 Author
 
-Shourya Rajpoot
+- Shourya Rajpoot — B.Tech CSE (AI & ML), JUIT Waknaghat
+- LinkedIn: https://www.linkedin.com/in/shourya-rajpoot-80881630b/ 
